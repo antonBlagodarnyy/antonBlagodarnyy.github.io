@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -32,23 +32,50 @@
       <div class="card">
         <div class="card-content">
           <div class="pics">
-            <img class="pic pic-logo" src="assets/angular.png" />
+            <img class="pic pic-logo" src="assets/grafana.jpeg" />
           </div>
-          <h2>Rick and Morty data</h2>
+          <h2>Monitorización de infraestructura</h2>
           <div class="description">
             <p>
-              Data search system that consumes the public data API for the Rick
-              and Morty series.
+              Sistema de monitorización desplegado en un VPS con Ubuntu,
+              utilizando Grafana, Prometheus, Node Exporter y cAdvisor. Permite
+              visualizar métricas de rendimiento del servidor, como el uso de
+              CPU, memoria, almacenamiento y contenedores Docker.
             </p>
           </div>
         </div>
         <div class="card-footer">
-          <a href="https://github.com/antonBlagodarnyy/RickAndMorty"
-            ><img src="assets/github.png" class="pic pic-logo"
-          /></a>
-          <a href="https://rick-and-morty-gray-five.vercel.app/"
-            ><img src="assets/link.png" class="pic pic-link"
-          /></a>
+          <a href="https://antonsgrafana.duckdns.org/public-dashboards/af82db44805141cd9da3992d659903f0">
+            <img src="assets/link.png" class="pic pic-link" />
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <div class="pics">
+            <img class="pic pic-logo" src="assets/angular.png" />
+            <img class="pic pic-logo" src="assets/springboot.png" />
+            <img class="pic pic-logo" src="assets/mysql.png" />
+                    <img class="pic pic-logo" src="assets/ubuntu.png" />
+          </div>
+          <h2>NoticiasStats</h2>
+          <div class="description">
+            <p>
+              Plataforma de análisis estadístico de noticias que recopila y
+              procesa artículos de diferentes medios españoles mediante Spring
+              Boot, Angular y MySQL. Incluye automatización de la recopilación
+              de datos con Spring Batch y cron.
+            </p>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="https://github.com/antonBlagodarnyy/NoticiasStats">
+            <img src="assets/github.png" class="pic pic-logo" />
+          </a>
+          <a href="https://noticiasscrapper.vercel.app/noticias">
+            <img src="assets/link.png" class="pic pic-link" />
+          </a>
         </div>
       </div>
 
@@ -62,12 +89,12 @@
 
           <h2>Auto</h2>
           <div class="description">
-            <p>Management system for freelancers that includes:</p>
+            <p>Sistema de gestión para autónomos que incluye::</p>
             <ol>
-              <li>Login system</li>
-              <li>Calendar</li>
-              <li>Product inventory</li>
-              <li>Customer portfolio</li>
+              <li>Sistema de inicio de sesión.</li>
+              <li>Calendario.</li>
+              <li>Inventario de productos.</li>
+              <li>Portafolio de clientes.</li>
             </ol>
           </div>
         </div>
@@ -80,64 +107,37 @@
           /></a>
         </div>
       </div>
-
-      <div class="card">
-        <div class="card-content">
-          <div class="pics">
-            <img class="pic pic-logo" src="assets/angular.png" />
-            <img class="pic pic-logo" src="assets/springboot.png" />
-            <img class="pic pic-logo" src="assets/mysql.png" />
-          </div>
-          <h2>ChatRoom</h2>
-          <div class="description">
-            <p>Public chat room with few restrictions.</p>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a href="https://github.com/antonBlagodarnyy/ChatRoom"
-            ><img src="assets/github.png" class="pic pic-logo"
-          /></a>
-          <a href="https://publicchatroom.duckdns.org/"
-            ><img src="assets/link.png" class="pic pic-link"
-          /></a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-content">
-          <div class="pics">
-            <img class="pic pic-logo" src="assets/angular.png" />
-            <img class="pic pic-logo" src="assets/nodejs.png" />
-            <img class="pic pic-logo" src="assets/springboot.png" />
-            <img class="pic pic-logo" src="assets/mysql.png" />
-          </div>
-          <h2>ChatMap</h2>
-          <div class="description">
-            <p>
-              Simple chat app that let's you find partners based on their
-              location.
-            </p>
-            <ol>
-              <li>Client signups and is asked for his location.</li>
-              <li>
-                Map is centered on users location and displays other users
-                locations.
-              </li>
-              <li>
-                On selecting a marker, it's possible to open a chat with that
-                user.
-              </li>
-            </ol>
-          </div>
-        </div>
-        <div class="card-footer">
-          <a href="https://github.com/antonBlagodarnyy/ChatMap"
-            ><img src="assets/github.png" class="pic pic-logo"
-          /></a>
-          <a href="https://chatmap.duckdns.org/"
-            ><img src="assets/link.png" class="pic pic-link"
-          /></a>
-        </div>
+<div class="card">
+  <div class="card-content">
+    <div class="pics">
+      <img class="pic pic-logo" src="assets/angular.png" />
+      <img class="pic pic-logo" src="assets/springboot.png" />
+      <img class="pic pic-logo" src="assets/mysql.png" />
+    </div>
+    <h2>ChatRoom</h2>
+    <div class="description">
+      <p>
+        Sala de chat pública desarrollada con Angular y Spring Boot.
+        Incluye:
+      </p>
+      <ul>
+        <li>Marca de tiempo automática en los mensajes.</li>
+        <li>Limitación de conexiones simultáneas y frecuencia de mensajes.</li>
+        <li>Desconexión automatica y reconexión manual.</li>
+        <li>Visualización de usuarios conectados en tiempo real.</li>
+        <li>Validación de nombres de usuario únicos por sesión.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card-footer">
+    <a href="https://github.com/antonBlagodarnyy/ChatRoom">
+      <img src="assets/github.png" class="pic pic-logo" />
+    </a>
+    <a href="https://publicchatroom.duckdns.org/">
+      <img src="assets/link.png" class="pic pic-link" />
+    </a>
+  </div>
+</div>
       </div>
     </div>
   </body>
